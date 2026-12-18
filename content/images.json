@@ -1,0 +1,203 @@
+{
+  "movil": {
+    "widths": [
+      480,
+      770
+    ],
+    "w": 770,
+    "h": 778,
+    "master": "exec-190b0754-8f3e-4c4b-b11f-589b2adf6d94.png",
+    "sha256": "230929c5accf54c63e2d1ccb2f0e9ee7255e4bfebefa2b9996278aa2a1ca0af1"
+  },
+  "futbol": {
+    "widths": [
+      1140,
+      1580,
+      2022
+    ],
+    "w": 2022,
+    "h": 778,
+    "master": "exec-190b0754-8f3e-4c4b-b11f-589b2adf6d94.png",
+    "sha256": "230929c5accf54c63e2d1ccb2f0e9ee7255e4bfebefa2b9996278aa2a1ca0af1"
+  },
+  "deportes": {
+    "widths": [
+      320,
+      583
+    ],
+    "w": 583,
+    "h": 435,
+    "master": "exec-102aa5c5-ed43-4ec7-ae20-e6f7376157e7.png",
+    "sha256": "e7c38989e3bd42abb68a5c4b48ab05a58c2de93dd6778892db43ee965346392a"
+  },
+  "cine": {
+    "widths": [
+      320,
+      583
+    ],
+    "w": 583,
+    "h": 435,
+    "master": "exec-102aa5c5-ed43-4ec7-ae20-e6f7376157e7.png",
+    "sha256": "e7c38989e3bd42abb68a5c4b48ab05a58c2de93dd6778892db43ee965346392a"
+  },
+  "series": {
+    "widths": [
+      320,
+      584
+    ],
+    "w": 584,
+    "h": 435,
+    "master": "exec-102aa5c5-ed43-4ec7-ae20-e6f7376157e7.png",
+    "sha256": "e7c38989e3bd42abb68a5c4b48ab05a58c2de93dd6778892db43ee965346392a"
+  },
+  "documentales": {
+    "widths": [
+      320,
+      583
+    ],
+    "w": 583,
+    "h": 436,
+    "master": "exec-102aa5c5-ed43-4ec7-ae20-e6f7376157e7.png",
+    "sha256": "e7c38989e3bd42abb68a5c4b48ab05a58c2de93dd6778892db43ee965346392a"
+  },
+  "infantil": {
+    "widths": [
+      320,
+      583
+    ],
+    "w": 583,
+    "h": 436,
+    "master": "exec-102aa5c5-ed43-4ec7-ae20-e6f7376157e7.png",
+    "sha256": "e7c38989e3bd42abb68a5c4b48ab05a58c2de93dd6778892db43ee965346392a"
+  },
+  "noticias": {
+    "widths": [
+      320,
+      584
+    ],
+    "w": 584,
+    "h": 436,
+    "master": "exec-102aa5c5-ed43-4ec7-ae20-e6f7376157e7.png",
+    "sha256": "e7c38989e3bd42abb68a5c4b48ab05a58c2de93dd6778892db43ee965346392a"
+  },
+  "partido": {
+    "widths": [
+      320,
+      583
+    ],
+    "w": 583,
+    "h": 435,
+    "master": "exec-eddeefa3-33c7-4f1f-a924-2bddb6824b73.png",
+    "sha256": "0fdff8f423aad08ff321df41a017c68170c349c5256694119f6edefb8431320a"
+  },
+  "sala": {
+    "widths": [
+      320,
+      583
+    ],
+    "w": 583,
+    "h": 435,
+    "master": "exec-eddeefa3-33c7-4f1f-a924-2bddb6824b73.png",
+    "sha256": "0fdff8f423aad08ff321df41a017c68170c349c5256694119f6edefb8431320a"
+  },
+  "soporte": {
+    "widths": [
+      320,
+      584
+    ],
+    "w": 584,
+    "h": 435,
+    "master": "exec-eddeefa3-33c7-4f1f-a924-2bddb6824b73.png",
+    "sha256": "0fdff8f423aad08ff321df41a017c68170c349c5256694119f6edefb8431320a"
+  },
+  "mando": {
+    "widths": [
+      320,
+      583
+    ],
+    "w": 583,
+    "h": 436,
+    "master": "exec-eddeefa3-33c7-4f1f-a924-2bddb6824b73.png",
+    "sha256": "0fdff8f423aad08ff321df41a017c68170c349c5256694119f6edefb8431320a"
+  },
+  "pantallas": {
+    "widths": [
+      320,
+      583
+    ],
+    "w": 583,
+    "h": 436,
+    "master": "exec-eddeefa3-33c7-4f1f-a924-2bddb6824b73.png",
+    "sha256": "0fdff8f423aad08ff321df41a017c68170c349c5256694119f6edefb8431320a"
+  },
+  "cliente": {
+    "widths": [
+      320,
+      584
+    ],
+    "w": 584,
+    "h": 436,
+    "master": "exec-eddeefa3-33c7-4f1f-a924-2bddb6824b73.png",
+    "sha256": "0fdff8f423aad08ff321df41a017c68170c349c5256694119f6edefb8431320a"
+  },
+  "stick": {
+    "widths": [
+      320,
+      639
+    ],
+    "w": 639,
+    "h": 396,
+    "master": "exec-d4d0df30-250c-494e-b8cc-675d9f474b07.png",
+    "sha256": "10d2c4c4e4f68d6de72a693fc9a6b246ee910a367d4af723c98e02da3804077a"
+  },
+  "telefono": {
+    "widths": [
+      320,
+      639
+    ],
+    "w": 639,
+    "h": 396,
+    "master": "exec-d4d0df30-250c-494e-b8cc-675d9f474b07.png",
+    "sha256": "10d2c4c4e4f68d6de72a693fc9a6b246ee910a367d4af723c98e02da3804077a"
+  },
+  "portatil": {
+    "widths": [
+      320,
+      640
+    ],
+    "w": 640,
+    "h": 396,
+    "master": "exec-d4d0df30-250c-494e-b8cc-675d9f474b07.png",
+    "sha256": "10d2c4c4e4f68d6de72a693fc9a6b246ee910a367d4af723c98e02da3804077a"
+  },
+  "mosaico": {
+    "widths": [
+      320,
+      639
+    ],
+    "w": 639,
+    "h": 397,
+    "master": "exec-d4d0df30-250c-494e-b8cc-675d9f474b07.png",
+    "sha256": "10d2c4c4e4f68d6de72a693fc9a6b246ee910a367d4af723c98e02da3804077a"
+  },
+  "router": {
+    "widths": [
+      320,
+      639
+    ],
+    "w": 639,
+    "h": 397,
+    "master": "exec-d4d0df30-250c-494e-b8cc-675d9f474b07.png",
+    "sha256": "10d2c4c4e4f68d6de72a693fc9a6b246ee910a367d4af723c98e02da3804077a"
+  },
+  "coral": {
+    "widths": [
+      320,
+      640
+    ],
+    "w": 640,
+    "h": 397,
+    "master": "exec-d4d0df30-250c-494e-b8cc-675d9f474b07.png",
+    "sha256": "10d2c4c4e4f68d6de72a693fc9a6b246ee910a367d4af723c98e02da3804077a"
+  }
+}

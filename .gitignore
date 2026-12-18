@@ -1,0 +1,9 @@
+.vercel/
+.private/
+keywords.csv
+site-config.json
+.vercel.env*
+.env*
+__pycache__/
+.DS_Store
+.image-usage.json

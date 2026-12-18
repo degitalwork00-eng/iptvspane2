@@ -1,0 +1,344 @@
+[
+  {
+    "path": "/",
+    "title": "Faro IPTV España",
+    "focus": "iptv españa",
+    "questions": [
+      "¿Qué incluye Faro IPTV España?",
+      "¿En cuántas pantallas puedo verlo a la vez?",
+      "¿Qué necesito para empezar desde España?"
+    ]
+  },
+  {
+    "path": "/precios/",
+    "title": "Precios y suscripciones",
+    "focus": "iptv precio",
+    "questions": [
+      "¿Cuánto cuesta el mes con el plan anual?",
+      "¿Qué diferencia de precio hay entre Premium y Diamond 4K?",
+      "¿Qué formas de pago se aceptan?"
+    ]
+  },
+  {
+    "path": "/comprar-iptv/",
+    "title": "Cómo contratar por WhatsApp",
+    "focus": "comprar IPTV",
+    "questions": [
+      "¿Qué datos tengo que enviar para hacer el pedido?",
+      "¿Cómo compruebo el total antes de pagar?",
+      "¿Puedo renovar por WhatsApp?"
+    ]
+  },
+  {
+    "path": "/prueba-iptv-gratis/",
+    "title": "Prueba de 24 horas",
+    "focus": "prueba iptv gratis",
+    "questions": [
+      "¿Cómo pido la prueba IPTV gratis?",
+      "¿Cuánto dura el acceso de prueba?",
+      "¿Qué conviene comprobar durante esas 24 horas?"
+    ]
+  },
+  {
+    "path": "/mejor-iptv-espana/",
+    "title": "Cómo comparar servicios en España",
+    "focus": "mejor iptv de españa",
+    "questions": [
+      "¿Cómo comparo la estabilidad de dos servicios?",
+      "¿Qué debo revisar antes de pagar un año?",
+      "¿Cuándo compensa elegir 4K?"
+    ]
+  },
+  {
+    "path": "/canales/",
+    "title": "Canales y categorías",
+    "focus": "canales iptv españa",
+    "questions": [
+      "¿Cómo consulto las categorías disponibles?",
+      "¿Cómo compruebo si está el canal que busco?",
+      "¿Qué diferencia hay entre un canal y el catálogo a la carta?"
+    ]
+  },
+  {
+    "path": "/instalacion/",
+    "title": "Instalación paso a paso",
+    "focus": "instalar IPTV",
+    "questions": [
+      "¿Qué necesito antes de instalar IPTV?",
+      "¿Se configura igual en una tele y en un móvil?",
+      "¿Cómo compruebo que el acceso funciona?"
+    ]
+  },
+  {
+    "path": "/dispositivos/",
+    "title": "Compatibilidad por dispositivo",
+    "focus": "dispositivos compatibles con IPTV",
+    "questions": [
+      "¿Cómo identifico el sistema de mi televisor?",
+      "¿Qué hago si mi tele no tiene una app compatible?",
+      "¿Qué significa una pantalla por plan?"
+    ]
+  },
+  {
+    "path": "/aplicaciones/",
+    "title": "Comparativa de los cinco reproductores",
+    "focus": "mejor reproductor iptv",
+    "questions": [
+      "¿Qué reproductor conviene para el mando de la tele?",
+      "¿La licencia de la aplicación incluye suscripción?",
+      "¿Dónde encuentro las descargas oficiales?"
+    ]
+  },
+  {
+    "path": "/guias/que-es-iptv/",
+    "title": "Cómo funciona la televisión por IP",
+    "focus": "que es el iptv",
+    "questions": [
+      "¿Qué significa IPTV?",
+      "¿En qué se diferencia de la televisión por antena?",
+      "¿Necesito un decodificador para verla?"
+    ]
+  },
+  {
+    "path": "/guias/iptv-legal/",
+    "title": "Cómo verificar la procedencia del contenido",
+    "focus": "IPTV legal en España",
+    "questions": [
+      "¿Es legal la tecnología IPTV?",
+      "¿Cómo compruebo quién distribuye un canal?",
+      "¿Qué señales de riesgo conviene revisar?"
+    ]
+  },
+  {
+    "path": "/guias/iptv-4k/",
+    "title": "Requisitos de imagen y conexión",
+    "focus": "iptv 4k",
+    "questions": [
+      "¿Cómo sé si mi pantalla reproduce 4K?",
+      "¿Por qué no veo todo en 4K?",
+      "¿Cómo pruebo la conexión antes de elegir plan?"
+    ]
+  },
+  {
+    "path": "/guias/iptv-futbol/",
+    "title": "Cómo probar el fútbol en directo",
+    "focus": "iptv futbol",
+    "questions": [
+      "¿Cómo confirmo la disponibilidad de un partido?",
+      "¿Cómo comparo el retardo en directo?",
+      "¿Qué hago si la imagen se corta durante el juego?"
+    ]
+  },
+  {
+    "path": "/guias/tdt/",
+    "title": "TDT por internet y televisión por IP",
+    "focus": "iptv tdt españa",
+    "questions": [
+      "¿Qué diferencia hay entre TDT e IPTV?",
+      "¿Cuándo puedo ver la TDT sin antena?",
+      "¿Dónde consulto la emisión oficial?"
+    ]
+  },
+  {
+    "path": "/guias/listas-iptv/",
+    "title": "Guía de listas y procedencia",
+    "focus": "listas iptv",
+    "questions": [
+      "¿Qué contiene una lista IPTV?",
+      "¿Cómo compruebo el origen de una lista?",
+      "¿Por qué una lista deja de mostrar canales?"
+    ]
+  },
+  {
+    "path": "/guias/listas-m3u/",
+    "title": "Formato, URL y validación de una lista",
+    "focus": "listas m3u",
+    "questions": [
+      "¿Qué diferencia hay entre archivo M3U y URL?",
+      "¿Cómo pruebo una lista M3U autorizada?",
+      "¿Por qué debo proteger la dirección de mi lista?"
+    ]
+  },
+  {
+    "path": "/guias/xtream-code/",
+    "title": "Credenciales y seguridad",
+    "focus": "xtream code",
+    "questions": [
+      "¿Qué datos pide un acceso de tipo Xtream?",
+      "¿En qué se diferencia de una URL M3U?",
+      "¿Qué hago si he compartido mis datos por error?"
+    ]
+  },
+  {
+    "path": "/instalacion/samsung/",
+    "title": "Samsung Smart TV y Tizen",
+    "focus": "iptv samsung",
+    "questions": [
+      "¿Cómo compruebo el modelo de mi Samsung?",
+      "¿Dónde busco la app en Tizen?",
+      "¿Qué hago si la tienda no muestra el reproductor?"
+    ]
+  },
+  {
+    "path": "/instalacion/lg/",
+    "title": "LG Smart TV y webOS",
+    "focus": "iptv lg",
+    "questions": [
+      "¿Cómo consulto la versión de webOS?",
+      "¿Dónde busco el reproductor en LG?",
+      "¿Qué hago si la aplicación se cierra al abrirla?"
+    ]
+  },
+  {
+    "path": "/instalacion/fire-tv-stick/",
+    "title": "Fire TV Stick y versiones compatibles",
+    "focus": "fire tv stick iptv",
+    "questions": [
+      "¿Cómo identifico mi versión de Fire TV?",
+      "¿Dónde descargo un reproductor compatible?",
+      "¿Cómo libero espacio si falla la instalación?"
+    ]
+  },
+  {
+    "path": "/instalacion/android-tv/",
+    "title": "Android TV y Google TV",
+    "focus": "android tv iptv",
+    "questions": [
+      "¿Cómo sé si mi tele usa Android TV o Google TV?",
+      "¿Cómo instalo la app con el mando?",
+      "¿Qué hago si el reproductor no aparece en la tienda?"
+    ]
+  },
+  {
+    "path": "/instalacion/android/",
+    "title": "Móviles y tabletas Android",
+    "focus": "iptv android",
+    "questions": [
+      "¿Qué debo comprobar antes de instalar un APK?",
+      "¿Cómo vuelvo a bloquear instalaciones externas?",
+      "¿Cómo limito el consumo de datos móviles?"
+    ]
+  },
+  {
+    "path": "/instalacion/iphone-ipad/",
+    "title": "iPhone y iPad",
+    "focus": "iphone iptv",
+    "questions": [
+      "¿Cómo identifico la aplicación correcta en la App Store?",
+      "¿Puedo usar el mismo proceso en iPad?",
+      "¿Cómo pruebo la reproducción por wifi en iOS?"
+    ]
+  },
+  {
+    "path": "/instalacion/pc-mac/",
+    "title": "Ordenadores Windows y macOS",
+    "focus": "iptv en pc",
+    "questions": [
+      "¿Cómo abro IPTV en Windows?",
+      "¿Cambia el proceso en un MacBook?",
+      "¿Cómo distingo un problema del ordenador de uno de red?"
+    ]
+  },
+  {
+    "path": "/instalacion/decodificador/",
+    "title": "Decodificadores y TV Box",
+    "focus": "decodificador iptv",
+    "questions": [
+      "¿Necesito una caja externa?",
+      "¿Qué conectores y sistema debo comprobar?",
+      "¿Cómo pruebo el mando y el sonido?"
+    ]
+  },
+  {
+    "path": "/aplicaciones/tivimate/",
+    "title": "TiviMate para televisor",
+    "focus": "tivimate iptv player",
+    "questions": [
+      "¿Cómo identifico TiviMate en Google Play?",
+      "¿Qué necesito para añadir una lista propia?",
+      "¿Cómo actualizo una lista en TiviMate?"
+    ]
+  },
+  {
+    "path": "/aplicaciones/ibo-player/",
+    "title": "IBO Player y vinculación",
+    "focus": "IBO Player",
+    "questions": [
+      "¿Cómo localizo la web oficial de IBO Player?",
+      "¿Para qué sirven los identificadores de la tele?",
+      "¿Qué diferencia hay entre activar la app y contratar televisión?"
+    ]
+  },
+  {
+    "path": "/aplicaciones/vlc/",
+    "title": "VLC y reproducción de archivos",
+    "focus": "vlc media player iptv",
+    "questions": [
+      "¿Cómo abro un archivo local en VLC?",
+      "¿Dónde pego una URL de red en VLC?",
+      "¿Qué compruebo si hay sonido pero no imagen?"
+    ]
+  },
+  {
+    "path": "/guias/iptv-smarters-pro-no-funciona/",
+    "title": "Diagnóstico de IPTV Smarters Pro",
+    "focus": "iptv smarters pro no funciona",
+    "questions": [
+      "¿Por qué se rechaza mi inicio de sesión?",
+      "¿Qué hago si la lista aparece vacía?",
+      "¿Qué puedo enviar a soporte sin exponer mi contraseña?"
+    ]
+  },
+  {
+    "path": "/guias/iptv-se-corta/",
+    "title": "Cortes y problemas de reproducción",
+    "focus": "IPTV se corta",
+    "questions": [
+      "¿Cómo detecto si falla el wifi?",
+      "¿Por qué ocurre solo a ciertas horas?",
+      "¿Cuándo debo contactar con soporte?"
+    ]
+  },
+  {
+    "path": "/blog/iptv-smarters-pro/",
+    "title": "IPTV Smarters Pro en Android y Fire TV, paso a paso",
+    "focus": "iptv smarters pro",
+    "questions": []
+  },
+  {
+    "path": "/blog/smart-iptv-playlist/",
+    "title": "Smart IPTV playlist, cómo cargar una lista en la tele",
+    "focus": "smart iptv playlist",
+    "questions": []
+  },
+  {
+    "path": "/guias/",
+    "title": "Biblioteca de guías",
+    "focus": "guías IPTV",
+    "questions": [
+      "¿Qué guía leo si acabo de empezar?",
+      "¿Cómo elijo un manual según mi televisor?",
+      "¿Dónde busco un problema de reproducción?"
+    ]
+  },
+  {
+    "path": "/blog/",
+    "title": "Artículos y tutoriales prácticos",
+    "focus": "blog IPTV España",
+    "questions": [
+      "¿Por dónde empiezo si tengo Fire TV?",
+      "¿Qué artículo explica cómo cargar una lista en Smart IPTV?",
+      "¿Dónde puedo comparar reproductores antes de instalar?"
+    ]
+  },
+  {
+    "path": "/preguntas-frecuentes/",
+    "title": "Preguntas frecuentes sobre el servicio",
+    "focus": "preguntas frecuentes IPTV",
+    "questions": [
+      "¿Cómo consulto una duda antes de contratar?",
+      "¿Qué datos necesito para renovar?",
+      "¿Cómo comunico una incidencia en mi acceso?"
+    ]
+  }
+]

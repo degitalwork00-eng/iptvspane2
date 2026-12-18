@@ -1,0 +1,13 @@
+tools/
+content/
+site-config*.json
+keywords.csv
+.private/
+CLAUDE.md
+AGENTS.md
+briefs/
+README.md
+*.py
+*.csv
+.env*
+.git/

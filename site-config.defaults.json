@@ -1,0 +1,30 @@
+{
+  "brand":"Faro IPTV España",
+  "url":"",
+  "whatsapp":"212727866871",
+  "trial":24,
+  "channels":"22.000",
+  "titles":"50.000",
+  "uptime":99,
+  "screens":1,
+  "payments":["Visa","Mastercard","Stripe","PayPal","Wise","Taptap Send"],
+  "plans":[
+    {"name":"Premium","quality":"HD y Full HD","prices":{"1":1499,"3":2499,"6":3499,"12":4999}},
+    {"name":"Diamond 4K","quality":"4K","prices":{"3":3499,"6":4499,"12":5999}}
+  ],
+  "refund":["100 % durante el primer mes desde la compra","50 % durante el segundo mes","Sin devolución después de dos meses"],
+  "publisher":"48, Lot Al Mamounia, Route de Sefrou, 30060 Fès, Marruecos",
+  "host":"Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, Estados Unidos",
+  "reviews":["Puedo ver todos mis programas favoritos y la reproducción es muy fluida. Lo agradezco.","Funciona bien. Muchas gracias. Como siempre, sois los mejores.","Ahora puedo ver todos los canales. Muchas gracias. El mejor servicio, sin duda."],
+  "players":{
+    "Smart IPTV":"https://siptv.app/",
+    "IBO Player":"https://iboplayer.com/",
+    "TiviMate":"https://play.google.com/store/apps/details?id=ar.tvplayer.tv",
+    "IPTV Smarters Pro":"https://getiptvsmarters.com/download",
+    "VLC":"https://www.videolan.org/vlc/"
+  },
+  "ios":"https://apps.apple.com/es/app/id1628995509",
+  "hero":"futbol",
+  "attention":["partido","sala","soporte"],
+  "categories":["deportes","cine","series","documentales","infantil","noticias"]
+}
