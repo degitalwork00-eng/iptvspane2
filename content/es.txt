@@ -9,7 +9,7 @@ Al contratar IPTV, precio y duración van de la mano. Compara el coste total de 
 # Cómo comparar las suscripciones IPTV
 Si buscas un plan IPTV barato para un solo mes, Premium cuesta 14,99 €. Para comparar un año completo, cuatro periodos de tres meses de Premium suman 99,96 €. Eligiendo directamente 12 meses por 49,99 € ahorras 49,97 € en ese mismo periodo.
 # ¿Qué cubre el pago?
-El precio del plan de IPTV España de 12 meses corresponde a una pantalla. Si eliges un reproductor con licencia de pago, consulta su precio por separado. El coste mensual de las tarjetas está redondeado, por lo que puede haber unos céntimos de diferencia al multiplicarlo por la duración.
+La opción anual de Faro IPTV España incluye una pantalla durante 12 meses. Si eliges un reproductor con licencia de pago, consulta su precio por separado. El coste mensual de las tarjetas está redondeado, por lo que puede haber unos céntimos de diferencia al multiplicarlo por la duración.
 ? Premium cuesta 49,99 € por 12 meses, unos 4,17 € al mes. El importe del pedido es el total del periodo.
 ? A 12 meses, Premium cuesta 49,99 € y Diamond 4K cuesta 59,99 €. Son 10 € de diferencia en el total anual.
 ? Puedes pagar con Visa, Mastercard, Stripe, PayPal, Wise o Taptap Send. Confirma el método antes de completar el pedido.
@@ -35,9 +35,11 @@ Pide tu prueba IPTV gratis por WhatsApp. Usa las 24 horas para comprobar la imag
 - Confirma con el equipo cuándo empieza y cuándo termina el acceso. Elige un día en el que puedas probarlo a tu hora habitual.
 - Prepara la app oficial y comprueba la reproducción en una única pantalla.
 # Prueba IPTV 24 horas en tu propia red
-Un buen test IPTV se parece a una tarde normal frente a la tele. Al empezar, cambia de categoría, escucha las voces y comprueba que el mando responde. Después mantén una emisión al menos un cuarto de hora. Repite esa misma prueba por la noche, cuando haya más actividad en tu red.
+Para saber si el servicio encaja en tu rutina, utiliza el test IPTV en tu horario habitual. Al empezar, cambia de categoría, escucha las voces y comprueba que el mando responde. Después mantén una emisión al menos un cuarto de hora. Repite esa misma prueba por la noche, cuando haya más actividad en tu red.
 # Del ensayo a la elección
 Si comparas varias pruebas IPTV, usa siempre el mismo equipo. Anota si hubo pausas, cuánto tardó la imagen en volver y si sucedió con más de un contenido. Con esos datos puedes decidir si te basta Premium o si tu equipo aprovecha el 4K. La prueba gratuita de IPTV es temporal y no equivale a una lista de acceso permanente.
+# ¿Qué anoto durante la prueba?
+Anota la hora, la conexión y las pausas en dos filas, una para la tarde y otra para la noche. Si ves diferencias, comparte los resultados con soporte sin enviar tus datos de acceso.
 ? Abre el botón de prueba y envía el mensaje preparado en WhatsApp con tu dispositivo.
 ? El acceso es de 24 horas. Confirma la hora de inicio en la conversación.
 ? Revisa los contenidos que te interesan, la sincronización de audio, los cambios de canal y la estabilidad a la hora de mayor uso.
@@ -52,12 +54,12 @@ Para elegir el mejor IPTV de España para tu casa, empieza por la pantalla que u
 Comprueba la procedencia autorizada de la oferta, el número de pantallas, el coste de la app si lo hubiera y cómo se solicita una devolución. Al comparar las mejores opciones de IPTV en España, separa el precio del acceso del coste de un equipo nuevo.
 # Cómo comparar la oferta de IPTV en España en 2026
 Una segunda residencia que se usa solo unas semanas puede justificar un plan corto. Si ves televisión a diario, compara el gasto anual. Para una tele Full HD, pagar más por resolución no añade píxeles a la pantalla.
-? Mide interrupciones durante franjas similares y con el mismo dispositivo. Una sola prueba de velocidad no mide la continuidad.
-? Para elegir un servicio IPTV estable, pide primero una prueba, confirma el total y lee las reglas de reembolso, especialmente los plazos.
+? Para reconocer un servicio IPTV estable, mide las interrupciones durante franjas similares y con el mismo dispositivo. Una sola prueba de velocidad no mide la continuidad.
+? Pide primero una prueba, confirma el total y lee las reglas de reembolso, especialmente los plazos.
 ? Cuando fuente, app, conexión y pantalla admiten esa resolución y notas la diferencia a tu distancia de visionado.
 
 @ /canales/|Canales IPTV España por categoría|mosaico
-Canales IPTV España reúne las categorías para explorar antes de contratar. Si buscas una emisión concreta, pregunta por ella durante la prueba de 24 horas.
+Explora las categorías de Canales IPTV España antes de contratar. Si buscas una emisión concreta, pregunta por ella durante la prueba de 24 horas.
 # Cómo comprobar una categoría
 Las listas de canales de TV cambian según el catálogo y la región. Para consultar la lista de canales de TV en España, anota el nombre completo del contenido, su idioma y el horario en España. Una categoría deportiva puede agrupar varios tipos de emisión. Su presencia por sí sola no confirma un partido ni una competición.
 # Directo o a la carta
@@ -220,7 +222,7 @@ Pulsa Inicio en el mando. En Ajustes busca Soporte y Acerca de este TV. Si no ap
 - Abre la aplicación y sigue su procedimiento de vinculación. Si muestra un identificador, mantenlo privado.
 - Vuelve al televisor y actualiza la lista con el mando. Prueba la navegación y el audio.
 # Cuando la búsqueda no devuelve resultados
-Comprueba las actualizaciones de la tele y el soporte del modelo en la página del desarrollador. Tizen no ejecuta APK de Android. Si no hay versión compatible, un equipo HDMI puede evitar cambiar de tele.
+En una Smart TV Samsung, IPTV depende de las aplicaciones disponibles para tu versión de Tizen. Comprueba las actualizaciones de la tele y el soporte del modelo en la página del desarrollador. Tizen no ejecuta APK de Android. Si no hay versión compatible, un equipo HDMI puede evitar cambiar de tele.
 ? En soporte busca Acerca de este TV o consulta el código de modelo en la etiqueta.
 ? En la sección Apps de Inicio, usando el buscador de la tienda de Samsung.
 ? Comprueba modelo y región. Usa otra aplicación compatible o un dispositivo HDMI.
@@ -235,7 +237,7 @@ La configuración de una app IPTV LG comienza en la tienda de webOS. La antigüe
 # Si vuelve a la pantalla de inicio
 Cierra otras aplicaciones y apaga el televisor por completo. Comprueba espacio disponible y actualizaciones. Si falla solo al abrir una lista grande, consulta al emisor si existe una versión más ligera.
 # Evita perder la vinculación
-Antes de desinstalar, revisa cómo recuperar la licencia del reproductor. Una reinstalación puede borrar ajustes locales y no soluciona incompatibilidades de sistema.
+En una tele LG, IPTV puede depender de una licencia vinculada al equipo. Antes de desinstalar, revisa cómo recuperarla con el desarrollador. Una reinstalación puede borrar ajustes locales y no soluciona incompatibilidades de sistema.
 ? En los ajustes de información de la tele. Los nombres cambian entre versiones de webOS.
 ? Pulsa Inicio y abre Apps o LG Content Store. Busca el nombre oficial del reproductor.
 ? Libera memoria, reinicia por completo y comprueba la versión antes de borrar datos.
@@ -258,7 +260,7 @@ Revisa Administrar aplicaciones instaladas, elimina solo programas que ya no use
 En Android TV, IPTV se maneja mejor con una aplicación diseñada para el mando. Lo mismo ocurre en Google TV. La versión móvil puede ser difícil de controlar en la tele.
 # Instalación desde el televisor
 - Abre Ajustes, Sistema e Información. Comprueba que el equipo usa Android TV o Google TV, incluido el caso de un Google TV Streamer.
-- En Aplicaciones busca TiviMate. Contrasta la ficha con el enlace de Google Play de nuestra guía.
+- En un Google TV Streamer, IPTV se configura desde el mismo menú que en una tele con Google TV. En Aplicaciones busca TiviMate. Contrasta la ficha con el enlace de Google Play de nuestra guía.
 - Instala y abre el reproductor. Selecciona Añadir lista y el tipo de origen autorizado que tengas disponible.
 - Guarda los cambios y recorre los grupos con las flechas. Comprueba que Atrás vuelve a la lista y que puedes cambiar de audio.
 # Si la tienda no ofrece la aplicación
@@ -275,7 +277,7 @@ Elige una app IPTV Android adecuada para la pantalla táctil de tu móvil o tabl
 - Si instalas un APK, permite temporalmente la instalación solo al navegador o gestor que uses y retira el permiso al terminar.
 - Abre el perfil recibido, comprueba el sonido y gira el móvil para probar la imagen a pantalla completa.
 # Controla batería y datos
-Prueba primero por wifi. En el apartado Uso de datos puedes consultar el consumo de la aplicación tras diez minutos y estimar el de una sesión más larga. Si se corta solo al bloquear el móvil, comprueba el comportamiento de la app en segundo plano.
+Para ver IPTV en Android fuera de casa, prueba primero por wifi. En el apartado Uso de datos puedes consultar el consumo de la aplicación tras diez minutos y estimar el de una sesión más larga. Si se corta solo al bloquear el móvil, comprueba el comportamiento de la app en segundo plano.
 ? El origen oficial, la versión compatible y que los permisos tengan sentido para reproducir vídeo.
 ? Busca Instalar aplicaciones desconocidas en Ajustes y desactiva el permiso concedido al navegador o gestor.
 ? Usa wifi, consulta el consumo por aplicación y configura un aviso de datos en el teléfono.
@@ -299,7 +301,7 @@ Para ver IPTV en PC o MacBook, empieza por abrir una fuente autorizada en VLC. A
 - Abre la web oficial de VideoLAN y elige Windows o macOS. En Mac comprueba el tipo de procesador en Acerca de este Mac.
 - Instala VLC desde la descarga oficial. Abre el programa directamente antes de asociar extensiones de archivos.
 - Si tienes una dirección, elige Abrir ubicación de red en Windows o Abrir red en macOS. Para archivos guardados utiliza Abrir archivo.
-- Prueba la reproducción en ventana y a pantalla completa. Si conectas la tele por HDMI, comprueba también el dispositivo de sonido.
+- Al elegir un reproductor IPTV, Windows puede preguntarte si quieres asociar los archivos multimedia al programa. Deja esa decisión para después de probar la reproducción en ventana y a pantalla completa. Si conectas la tele por HDMI, comprueba también el dispositivo de sonido.
 # Diagnóstico rápido
 Antes de ver TV en PC por internet, reproduce un vídeo local que conozcas. Si también va a tirones, revisa la carga del ordenador y la configuración de vídeo. Si solo falla la red, vuelve a probar por cable antes de reinstalar.
 ? Descarga un reproductor para Windows desde su fuente oficial y abre el archivo o la dirección correctos.
@@ -420,7 +422,7 @@ Instalar el reproductor, activar su licencia y disponer de una fuente de vídeo 
 - Revisa si la acción sustituye listas anteriores. Conserva su origen antes de confirmar. Envía la configuración una sola vez y espera el resultado del portal.
 - Vuelve al televisor. Usa la opción de recarga que indique la app o ciérrala y ábrela de nuevo. Comprueba que ves tus grupos y que puedes abrir una entrada.
 # La lista aparece vacía
-Si el portal acepta el envío pero la tele sigue igual, revisa el identificador mostrado por esa instalación. Comprueba también que no esté seleccionado un grupo de favoritos vacío. No borres todas las listas para repetir un único paso.
+En Smart IPTV, cargar lista y actualizar la pantalla son dos pasos distintos. Si el portal acepta el envío pero la tele sigue igual, revisa el identificador mostrado por esa instalación. Comprueba también que no esté seleccionado un grupo de favoritos vacío. No borres todas las listas para repetir un único paso.
 # Hay nombres pero no se ve nada
 Ver nombres significa que el reproductor ha leído al menos parte de la lista. Detén la reproducción en la tele y prueba una entrada autorizada en VLC. Si también falla, confirma la vigencia del origen con el emisor. Si en VLC funciona, consulta los formatos que admite el televisor.
 # Actualizar sin crear duplicados
@@ -439,7 +441,7 @@ En el blog IPTV España encontrarás tutoriales para pasar de una aplicación re
 ? Consulta la comparativa de aplicaciones. Distingue el mando, el sistema y los formatos de acceso.
 
 @ /preguntas-frecuentes/|Preguntas frecuentes IPTV y soporte|soporte
-En estas preguntas frecuentes IPTV verás cómo consultar una oferta, renovar el acceso o informar de un problema desde España.
+En la sección de preguntas frecuentes IPTV puedes consultar cómo renovar tu acceso o informar de un problema desde España.
 ? Abre el menú de WhatsApp y elige información o prueba. Indica qué equipo utilizas y qué deseas comprobar.
 ? Indica que deseas renovar, el plan y el periodo. El soporte te indicará cómo identificar tu pedido de forma privada.
 ? Elige ayuda de acceso o informar de un error. Envía la hora, el dispositivo y el mensaje sin datos de sesión.

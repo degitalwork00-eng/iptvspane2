@@ -134,7 +134,7 @@ def home(p):
     <a href="/guias/iptv-futbol/" class="broadcast">{ico('radio',19)} <span>Deportes</span><i></i>Fútbol</a></div></section>
     <section class="wrap attention" aria-label="Ventajas de Faro IPTV">{row}</section>
     {pricing(True)}
-    <section class="wrap block split">{photo("pantallas","IPTV España en tus dispositivos")}<div><span class="eyebrow">Tu servicio IPTV en España</span><h2>Del salón al móvil</h2><p>Disfruta de IPTV en España en la tele de casa, en tu portátil o en el móvil. Detén la reproducción en una pantalla antes de pasar a otra.</p>{link(devices,"Ver dispositivos compatibles")}<br>{link("/mejor-iptv-espana/","Cómo comparar servicios IPTV")}</div></section>
+    <section class="wrap block split">{photo("pantallas","IPTV España en tus dispositivos")}<div><span class="eyebrow">Tu servicio IPTV en España</span><h2>Del salón al móvil</h2><p>Con Faro IPTV España puedes ver la tele en el salón, en tu portátil o en el móvil. Detén la reproducción en una pantalla antes de pasar a otra.</p>{link(devices,"Ver dispositivos compatibles")}<br>{link("/mejor-iptv-espana/","Cómo comparar servicios IPTV")}</div></section>
     <section class="wrap block"><div class="head"><h2>Canales, cine y series</h2>{link(channels,"Explorar categorías")}</div>{categories()}</section>
     <section class="wrap block split reverse">{photo("mando","Instalación IPTV")}<div><span class="eyebrow">Primeros pasos</span><h2>Prepara tu televisor</h2><ol><li>Identifica el sistema de tu pantalla.</li><li>Elige un <a href="{apps}">reproductor compatible</a>.</li><li>Prueba la imagen y el sonido con tu conexión.</li></ol>{link(setup,"Ver la guía de instalación","btn ghost")}</div></section>
     {reviews}{faq(p)}<section class="wrap block"><div class="head"><h2>Guías y tutoriales</h2>{link(guides,"Ver todas las guías")}</div>{tiles(posts+["/guias/iptv-se-corta/"])}</section>'''
@@ -231,7 +231,7 @@ if out.exists():shutil.rmtree(out)
 shutil.copytree('assets',out/'assets')
 for ext in ['svg','ico']:shutil.copy('favicon.'+ext,out)
 for current,p in pages.items():
-    content=home(p)if current=='/'else inside(p)
+    content=home(p) if current=='/'else inside(p)
     write(out/current.strip('/')/'index.html',document(p,content))
 current='/404.html'
 write(out/'404.html',document(dict(h1='Página no encontrada',desc='No encontramos esta página.'),'<section class="wrap block"><h1>Página no encontrada</h1>'+link('/','Volver a Inicio')+'</section>',True))

@@ -255,3 +255,4 @@ aside .actions{gap:22px}
  .hero p{font-size:15px}
  .hero .btn{font-size:13px;padding:0 14px}
 }
+@media(min-width:1041px){.hero:after{background:linear-gradient(90deg,#080c13 0%,#080c13eb 16%,#080c13c9 31%,#080c1382 40%,transparent 54%),linear-gradient(0deg,var(--bg),#080c1359 14%,transparent 36%)}}
