@@ -9,7 +9,7 @@ Al contratar IPTV, precio y duración van de la mano. Compara el coste total de 
 # Cómo comparar las suscripciones IPTV
 Si buscas un plan IPTV barato para un solo mes, Premium cuesta 14,99 €. Para comparar un año completo, cuatro periodos de tres meses de Premium suman 99,96 €. Eligiendo directamente 12 meses por 49,99 € ahorras 49,97 € en ese mismo periodo.
 # ¿Qué cubre el pago?
-La opción anual de Faro IPTV España incluye una pantalla durante 12 meses. Si eliges un reproductor con licencia de pago, consulta su precio por separado. El coste mensual de las tarjetas está redondeado, por lo que puede haber unos céntimos de diferencia al multiplicarlo por la duración.
+La opción anual de IPTV España incluye una pantalla durante 12 meses. Si eliges un reproductor con licencia de pago, consulta su precio por separado. El coste mensual de las tarjetas está redondeado, por lo que puede haber unos céntimos de diferencia al multiplicarlo por la duración.
 ? Premium cuesta 49,99 € por 12 meses, unos 4,17 € al mes. El importe del pedido es el total del periodo.
 ? A 12 meses, Premium cuesta 49,99 € y Diamond 4K cuesta 59,99 €. Son 10 € de diferencia en el total anual.
 ? Puedes pagar con Visa, Mastercard, Stripe, PayPal, Wise o Taptap Send. Confirma el método antes de completar el pedido.
@@ -447,9 +447,9 @@ En la sección de preguntas frecuentes IPTV puedes consultar cómo renovar tu ac
 ? Elige ayuda de acceso o informar de un error. Envía la hora, el dispositivo y el mensaje sin datos de sesión.
 
 @ /aviso-legal/|Aviso legal|soporte
-Este sitio presenta la oferta de Faro IPTV España y publica información sobre televisión por internet, reproductores y dispositivos.
+Este sitio presenta la oferta de IPTV España y publica información sobre televisión por internet, reproductores y dispositivos.
 # Responsable de la publicación
-Faro IPTV España. Dirección de publicación en {publisher}. Puedes contactar por WhatsApp mediante el botón de esta página.
+IPTV España. Dirección de publicación en {publisher}. Puedes contactar por WhatsApp mediante el botón de esta página.
 # Alojamiento
 {hosting}
 # Contenidos y enlaces
@@ -458,7 +458,7 @@ Las marcas mencionadas pertenecen a sus titulares. Los enlaces oficiales facilit
 Utiliza únicamente contenidos y fuentes para los que dispongas de autorización. Comunica por WhatsApp cualquier error en la información indicando la página afectada.
 
 @ /condiciones/|Condiciones de contratación|cliente
-Estas condiciones describen el uso personal del servicio de Faro IPTV España. Antes de confirmar, revisa el precio total, la duración y el dispositivo elegido.
+Estas condiciones describen el uso personal del servicio de IPTV España. Antes de confirmar, revisa el precio total, la duración y el dispositivo elegido.
 # Pedido y pago
 El botón del plan prepara una solicitud por WhatsApp. El envío del mensaje no genera un cobro. Confirma en la conversación el plan, la duración, la fecha de inicio y la forma de pago. Los importes se expresan en euros para el periodo completo.
 Los métodos disponibles son {payments}. El equivalente mensual es orientativo y está redondeado a céntimos. La licencia de un reproductor externo puede tener un coste propio.
@@ -469,7 +469,7 @@ La calidad depende de la fuente, la conexión del cliente y la compatibilidad de
 El soporte por WhatsApp está disponible las 24 horas. Conserva el justificante para identificar tu pedido. Consulta la política de reembolsos. Estas condiciones no limitan los derechos imperativos que correspondan a los consumidores.
 
 @ /privacidad/|Privacidad y uso de datos|portatil
-Faro IPTV España atiende solicitudes y pedidos a través de WhatsApp. Puedes navegar por las páginas informativas sin crear una cuenta.
+IPTV España atiende solicitudes y pedidos a través de WhatsApp. Puedes navegar por las páginas informativas sin crear una cuenta.
 # Al navegar
 El alojamiento puede tratar datos técnicos como IP, hora, ruta y navegador para entregar la web y protegerla. Las fuentes y las imágenes se sirven desde el propio sitio. La web utiliza memoria de sesión del navegador para evitar repetir avisos de contacto y no incorpora píxeles de publicidad.
 # Al abrir WhatsApp

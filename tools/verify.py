@@ -32,6 +32,9 @@ def check():
         assert '<link rel="canonical" href="'+base+path+'">' in text,path
         assert '<meta property="og:url" content="'+base+path+'">' in text,path
         assert text.count('<h1>')==1,path
+        assert f'<meta property="og:site_name" content="{cfg["brand"]}">' in text,path
+        assert text.count(f'aria-label="{cfg["brand"]}, inicio"')==2,path
+        assert all(cfg["brand"] in unquote(url) for url in re.findall('href="(https://wa.me/[^"]+)"',text)),path
         titles.add(re.search('<title>(.*?)</title>',text)[1])
         descriptions.add(re.search('name="description" content="(.*?)"',text)[1])
         graph=json.loads(re.search('application/ld\\+json">(.*?)</script>',text)[1])['@graph']

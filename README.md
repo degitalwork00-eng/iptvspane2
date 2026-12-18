@@ -1,4 +1,4 @@
-# Faro IPTV España
+# IPTV España
 
 Sitio estático en español generado con la biblioteca estándar de Python 3.10 o posterior.
 

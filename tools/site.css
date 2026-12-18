@@ -34,9 +34,9 @@ picture,img{display:block;width:100%;height:100%;object-fit:cover}
 .actions{gap:14px;flex-wrap:wrap}
 header{background:#080c13;position:relative;z-index:4;border-bottom:1px solid #ffffff0d}
 .top{height:80px;justify-content:space-between;gap:30px}
-.logo{font-size:29px;letter-spacing:-.065em;gap:7px;color:white}
+.logo{font-size:29px;letter-spacing:-.065em;gap:7px;color:white;white-space:nowrap}
 .logo svg{width:45px;height:43px}
-.logo b{color:var(--lime);font-weight:800;margin-left:3px}
+.logo b{color:var(--lime);font-weight:800;margin-left:2px}
 nav{gap:clamp(18px,2.5vw,40px);font-size:15px;letter-spacing:-.02em;font-weight:540;color:#e1e5ed}
 nav a{position:relative;padding:12px 0}
 nav a[aria-current]{color:var(--lime)}
@@ -241,7 +241,7 @@ aside .actions{gap:22px}
  .btn.wachat{font-size:12px;padding:0 10px}.navright{gap:10px}.hero p{font-size:15px}.hero h1{font-size:13vw}
  .benefit div{padding:13px;column-gap:7px}.benefit strong{font-size:15px}.benefit span{font-size:12px}
  .toggle button{font-size:13px;padding:0 11px}.pills button{font-size:11px}.pills small{font-size:9.5px}.js .pills{gap:4px}
- .plan{padding-inline:14px}.plan li{font-size:14px}.trial{padding-inline:18px}.logo{font-size:21px}
+ .plan{padding-inline:14px}.plan li{font-size:14px}.trial{padding-inline:18px}.logo{font-size:19px}.logo svg{width:28px;height:28px}
 }
 @media(prefers-reduced-motion:reduce){*,*:after,*:before{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 #menu[aria-expanded=false] svg:last-child,#menu[aria-expanded=true] svg:first-child{display:none}

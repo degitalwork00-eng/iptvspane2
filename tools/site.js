@@ -17,14 +17,14 @@ all('[data-duration]').forEach(button=>button.onclick=()=>{
   table.querySelectorAll('.plan').forEach(p=>p.classList.toggle('selected',p.dataset.m===button.dataset.duration));
 });
 function openChat(){
-  try{sessionStorage.setItem('faro-chat','1')}catch{}
+  try{sessionStorage.setItem('iptv-es-chat','1')}catch{}
   if(!dialog.open)dialog.showModal();
 }
 all('[data-wa]').forEach(b=>b.onclick=openChat);
 dialog.addEventListener('click',e=>{if(e.target===dialog||e.target.closest('a'))dialog.close()});
 const hero=one('.hero'),sticky=one('#sticky'),prices=one('#planes'),final=one('.final');
 let auto=!!hero;
-try{if(sessionStorage.getItem('faro-chat'))auto=false}catch{auto=false}
+try{if(sessionStorage.getItem('iptv-es-chat'))auto=false}catch{auto=false}
 function scrollState(){
  if(!hero)return;
  const y=window.innerHeight,box=prices.getBoundingClientRect();

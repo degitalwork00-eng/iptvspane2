@@ -54,7 +54,9 @@ def group(prefix):
 def ico(name,size=20):
     return f'<svg aria-hidden="true" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">{icons[name]}</svg>'
 wa='''<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 1a11 11 0 0 0-9.6 16.4L1 23l5.8-1.5A11 11 0 1 0 12 1Zm0 2a9 9 0 0 0-7.45 14L3.8 20.2l3.35-.86A9 9 0 1 0 12 3Zm-4.1 4c.35-.1.95-.1 1.12.26l1.1 2.5c.11.29-.26.76-.83 1.44-.18.21-.15.42-.03.62.67 1.15 1.86 2.23 3.35 2.87.29.12.52.16.73-.1l1.1-1.35c.16-.18.41-.2.63-.1l2.4 1.14c.39.21.24.87.16 1.25-.24 1.08-1.65 1.87-2.78 1.83-2.16-.08-5.14-1.82-6.85-3.99-1.32-1.67-2.76-4.63-.1-6.37Z"/></svg>'''
-logo='<a class="logo" href="/" aria-label="Faro IPTV, inicio">'+read('favicon.svg').strip().replace('<svg ','<svg aria-hidden="true" ')+'<span>Faro<b>IPTV</b></span></a>'
+word, _, region = brand.partition(' ')
+mark=read('favicon.svg').strip().replace('<svg ','<svg aria-hidden="true" ')
+logo=f'<a class="logo" href="/" aria-label="{e(brand)}, inicio">{mark}<span>{e(word)} <b>{e(region)}</b></span></a>'
 def wa_url(msg):
     return 'https://wa.me/'+C['whatsapp']+'?text='+quote(msg,safe='')
 def contact(text='WhatsApp',cls='ghost'):
@@ -128,13 +130,13 @@ def home(p):
     reviews=f'<section class="wrap block"><div class="eyebrow">Opiniones de clientes</div><h2>Lo que nos cuentan</h2><div class="reviews">{quotes}</div><p class="note">Extractos de mensajes de clientes traducidos del inglés.</p></section>' if quotes else ''
     return f'''<section class="hero">{photo(C['hero'],'IPTV España en directo','bg',hero=True)}
     <div class="wrap"><div class="heroCopy"><div class="live"><i></i>Televisión en directo</div>
-    <h1>IPTV España<br><em>a tu manera.</em></h1>
+    <h1>{brand}<br><em>a tu manera.</em></h1>
     <p>Más de <strong>{C["channels"]} canales</strong> y <strong>{C["titles"]} películas y series</strong> en tu pantalla favorita. Desde <strong>{monthly("12",plans[0]["prices"]["12"])}/mes</strong>.</p>
     <div class="actions">{trial_btn()}{link("#planes","Ver precios","btn ghost","arrow-down")}</div></div>
     <a href="/guias/iptv-futbol/" class="broadcast">{ico('radio',19)} <span>Deportes</span><i></i>Fútbol</a></div></section>
-    <section class="wrap attention" aria-label="Ventajas de Faro IPTV">{row}</section>
+    <section class="wrap attention" aria-label="Ventajas de {brand}">{row}</section>
     {pricing(True)}
-    <section class="wrap block split">{photo("pantallas","IPTV España en tus dispositivos")}<div><span class="eyebrow">Tu servicio IPTV en España</span><h2>Del salón al móvil</h2><p>Con Faro IPTV España puedes ver la tele en el salón, en tu portátil o en el móvil. Detén la reproducción en una pantalla antes de pasar a otra.</p>{link(devices,"Ver dispositivos compatibles")}<br>{link("/mejor-iptv-espana/","Cómo comparar servicios IPTV")}</div></section>
+    <section class="wrap block split">{photo("pantallas","IPTV España en tus dispositivos")}<div><span class="eyebrow">Tu servicio IPTV en España</span><h2>Del salón al móvil</h2><p>Puedes ver la tele en el salón, en tu portátil o en el móvil. Detén la reproducción en una pantalla antes de pasar a otra.</p>{link(devices,"Ver dispositivos compatibles")}<br>{link("/mejor-iptv-espana/","Cómo comparar servicios IPTV")}</div></section>
     <section class="wrap block"><div class="head"><h2>Canales, cine y series</h2>{link(channels,"Explorar categorías")}</div>{categories()}</section>
     <section class="wrap block split reverse">{photo("mando","Instalación IPTV")}<div><span class="eyebrow">Primeros pasos</span><h2>Prepara tu televisor</h2><ol><li>Identifica el sistema de tu pantalla.</li><li>Elige un <a href="{apps}">reproductor compatible</a>.</li><li>Prueba la imagen y el sonido con tu conexión.</li></ol>{link(setup,"Ver la guía de instalación","btn ghost")}</div></section>
     {reviews}{faq(p)}<section class="wrap block"><div class="head"><h2>Guías y tutoriales</h2>{link(guides,"Ver todas las guías")}</div>{tiles(posts+["/guias/iptv-se-corta/"])}</section>'''
@@ -192,8 +194,8 @@ def footer():
     ft=''.join(f'<div><strong>{name}</strong>'+''.join(f'<a href="{k}">{pages[k]["title"]}</a>' for k in paths)+'</div>'for name,paths in sections)
     opt=[('messages-square','Información o prueba gratuita','Quisiera información sobre la prueba gratuita de 24 horas.'),('shopping-bag','Pedido o renovación','Me gustaría hacer un pedido o renovar mi acceso.'),('life-buoy','Ayuda con el acceso','Necesito ayuda con mi acceso.'),('bug','Informar de un error','Quiero informar de un error.')]
     buttons=''.join(f'<a class="line" href="{wa_url("Hola, "+brand+". "+msg)}" target="_blank" rel="noopener">{ico(ic)}{name}{ico("chevron-right",16)}</a>'for ic,name,msg in opt)
-    return f'''<section class="wrap final">{photo("partido","Prueba de IPTV 24 horas")}<div><h2>Prueba Faro IPTV en casa</h2><p>24 horas gratis en tu propia pantalla.</p>{trial_btn("Pedir prueba gratis")}</div></section></main>
-    <footer><div class="wrap"><div>{logo}{contact("WhatsApp")}</div>{ft}</div><p class="wrap">© {brand} · España</p></footer>
+    return f'''<section class="wrap final">{photo("partido","Prueba de IPTV 24 horas")}<div><h2>Prueba la televisión en casa</h2><p>24 horas gratis en tu propia pantalla.</p>{trial_btn("Pedir prueba gratis")}</div></section></main>
+    <footer><div class="wrap"><div>{logo}{contact("WhatsApp")}</div>{ft}</div><p class="wrap">© {brand}</p></footer>
     <dialog aria-labelledby="dialogtitle"><form method="dialog"><button aria-label="Cerrar">{ico("x")}</button></form><span class="eyebrow">WhatsApp · 24/7</span><h2 id="dialogtitle">¿En qué te ayudamos?</h2>{buttons}</dialog>
     <div id="sticky" hidden>{trial_btn()}</div>'''
 def schema(p):
@@ -210,13 +212,17 @@ def schema(p):
         data.append({"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}}for q,a in p['faq']]})
     return json.dumps({"@context":"https://schema.org","@graph":data},ensure_ascii=False)
 def document(p,body,error=False):
-    title='IPTV España desde 4,17 €/mes · Faro IPTV' if current=='/' else p['h1']+' | Faro IPTV'
+    title=p['h1']
+    if current=='/':
+        title=f'{brand} desde {monthly("12",plans[0]["prices"]["12"])}/mes · Prueba gratis 24 h'
+    elif brand.casefold() not in title.casefold():
+        title+=' | '+brand
     desc=p['desc']
     if len(desc)>160:desc=desc[:156].rsplit(' ',1)[0].rstrip(',.')+'…'
     meta='<meta name="robots" content="noindex,nofollow">' if error or not base else ''
     if not error:
         kind='article' if current in posts else 'website'
-        meta+=f'''<link rel="canonical" href="{base+current}"><meta property="og:url" content="{base+current}"><meta property="og:type" content="{kind}"><meta property="og:locale" content="es_ES"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{base}/assets/img/social.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><script type="application/ld+json">{schema(p)}</script>'''
+        meta+=f'''<link rel="canonical" href="{base+current}"><meta property="og:url" content="{base+current}"><meta property="og:type" content="{kind}"><meta property="og:site_name" content="{e(brand)}"><meta property="og:locale" content="es_ES"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{base}/assets/img/social.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><script type="application/ld+json">{schema(p)}</script>'''
     css=re.sub(r'\s+',' ',read('tools/site.css'))
     return f'''<!doctype html><html lang="es-ES"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="theme-color" content="#080c14">
     <link rel="icon" sizes="any" href="/favicon.ico"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
