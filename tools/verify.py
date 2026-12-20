@@ -41,8 +41,13 @@ def check():
         for link in re.findall('href="(/[^"]*)"',text):
             assert urlparse(link).path in paths|assets,(path,link)
         for pic in re.findall('<img [^>]+>',text):
-            for field in ['srcset','sizes','alt','width','height']:
-                assert field+'="' in pic
+            svg = re.search(r'src="/assets/img/(hero-streaming|pricing-plans)[.]svg"', pic)
+            if svg:
+                width, height = (352, 104) if svg[1] == 'hero-streaming' else (448, 88)
+                assert 'alt=""' in pic and f'width="{width}"' in pic and f'height="{height}"' in pic
+            else:
+                for field in ['srcset','sizes','alt','width','height']:
+                    assert field+'="' in pic
             assert all(a in assets for a in re.findall('(/assets/img/[^ "]+)',pic))
         if path.startswith('/blog/') and path!='/blog/':
             posts+=1

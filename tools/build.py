@@ -113,7 +113,7 @@ def pricing(home):
         tables+=f'<div class="table {"inactive" if i and home else ""}" id="tier{i}">{heading}<div class="pills" aria-label="Duración">{pills}</div><div class="plans" style="--cols:{len(plan["prices"])}">{cards}</div></div>'
     tabs=f'''<h2>Elige tu plan</h2><div class="toggle"><button data-tier="0" aria-controls="tier0" aria-pressed="true">{ico("zap",18)}Premium</button><button data-tier="1" aria-controls="tier1" aria-pressed="false">{ico("gem",18)}Diamond 4K</button></div>''' if home else ''
     tail=link(price,'Comparar todos los precios') if home else link('/comprar-iptv/','Cómo hacer tu pedido')
-    return f'''<section id="planes" class="wrap pricing">{tabs}{tables}<p class="paymentline">Pago por el periodo completo con {", ".join(C["payments"][:-1])} o {C["payments"][-1]}.<br>Reembolso del {C["refund"][0].lower()}. <a href="{refund}">Ver condiciones</a></p>{tail}</section>'''
+    return f'''<section id="planes" class="wrap pricing">{tabs}<img class="home-pricing-visual" style="display:block;width:min(336px,100%);height:auto;margin:0 auto 24px" src="/assets/img/pricing-plans.svg" width="448" height="88" loading="lazy" decoding="async" alt="">{tables}<p class="paymentline">Pago por el periodo completo con {", ".join(C["payments"][:-1])} o {C["payments"][-1]}.<br>Reembolso del {C["refund"][0].lower()}. <a href="{refund}">Ver condiciones</a></p>{tail}</section>'''
 def faq(p):
     if not p['faq']:return ''
     return '<section class="wrap block questions"><div><div class="eyebrow">Resolvemos tus dudas</div><h2>Preguntas frecuentes</h2>'+contact('Hablar por WhatsApp')+'</div><div>'+''.join(f'<details><summary>{q}{ico("plus")}</summary><p>{a}</p></details>'for q,a in p['faq'])+'</div></section>'
@@ -132,7 +132,8 @@ def home(p):
     <div class="wrap"><div class="heroCopy"><div class="live"><i></i>Televisión en directo</div>
     <h1>{brand}<br><em>a tu manera.</em></h1>
     <p>Más de <strong>{C["channels"]} canales</strong> y <strong>{C["titles"]} películas y series</strong> en tu pantalla favorita. Desde <strong>{monthly("12",plans[0]["prices"]["12"])}/mes</strong>.</p>
-    <div class="actions">{trial_btn()}{link("#planes","Ver precios","btn ghost","arrow-down")}</div></div>
+    <div class="actions">{trial_btn()}{link("#planes","Ver precios","btn ghost","arrow-down")}</div>
+    <img class="home-hero-visual" style="display:block;width:min(264px,100%);height:auto;margin:16px 0 0" src="/assets/img/hero-streaming.svg" width="352" height="104" decoding="async" alt=""></div>
     <a href="/guias/iptv-futbol/" class="broadcast">{ico('radio',19)} <span>Deportes</span><i></i>Fútbol</a></div></section>
     <section class="wrap attention" aria-label="Ventajas de {brand}">{row}</section>
     {pricing(True)}
